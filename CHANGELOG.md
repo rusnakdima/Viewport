@@ -13,3 +13,5 @@ First release: `v0.1.0`.
   wayvnc `wayvncctl`; JSON output, no credential read or printed).
 - Packaging assets: desktop entry, icons, Linux/macOS launcher, Android
   resources.
+- Release pipeline: `.github/workflows/release.yml` calls forge-ci
+  `app-release.yml@v1.19`; engine refs pinned in `ci/pinned-refs.env`.
