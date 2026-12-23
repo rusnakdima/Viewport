@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Viewport
+Comment=Remote desktop for your Linux machine
+Exec=viewport
+Icon=viewport
+Terminal=false
+Categories=Network;RemoteAccess;Utility;

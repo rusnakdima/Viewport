@@ -1,0 +1,7 @@
+{
+  "programs": [
+    { "id": "terminal", "label": "Terminal", "command": "kitty" },
+    { "id": "editor", "label": "Editor", "command": "codium" },
+    { "id": "files", "label": "Files", "command": "kitty --title Files yazi" }
+  ]
+}
